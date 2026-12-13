@@ -1,0 +1,7 @@
+{
+  "name": "project-kit-marketplace",
+  "owner": { "name": "owner" },
+  "plugins": [
+    { "name": "project-kit", "source": "./", "description": "Plan-first project kit: /project-kit:kickoff, /project-kit:audit, /project-kit:agents" }
+  ]
+}
