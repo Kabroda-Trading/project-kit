@@ -1,5 +1,6 @@
 {
   "name": "project-kit",
   "description": "Plan-first project kit: kickoff new projects, audit drifted ones, and design multi-agent systems with docs, Mermaid diagrams, and SOPs.",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "author": { "name": "Kabroda-Trading" }
 }
